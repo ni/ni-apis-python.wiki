@@ -13,6 +13,11 @@ graph RL
     ni.measurementlink.measurement.v2.proto --> ni.measurementlink.proto
     ni.measurementlink.pinmap.v1.proto
     ni.measurementlink.pinmap.v1.client --> ni.measurementlink.pinmap.v1.proto
+    ni.measurementlink.pinmap.v1.client --> ni-grpc-extensions
+    ni.measurementlink.pinmap.v1.client --> ni.measurementlink.discovery.v1.client
+    ni.measurementlink.pinmap.v1.client --> ni.measurementlink.measurement.v1.proto
+    ni.measurementlink.pinmap.v1.client --> ni.measurementlink.measurement.v2.proto
+    ni.measurementlink.pinmap.v1.client --> ni.measurementlink.sessionmanagement.v1.client
     ni.measurementlink.sessionmanagement.v1.proto --> nitypes
     ni.measurementlink.sessionmanagement.v1.client --> ni.measurementlink.sessionmanagement.v1.proto
     ni.measurementlink.sessionmanagement.v1.client --> ni.measurementlink.proto
