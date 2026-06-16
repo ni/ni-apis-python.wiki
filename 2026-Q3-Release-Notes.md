@@ -28,7 +28,13 @@ Stays at 1.1.0 - No new code
 ### ni.measurements.metadata.v1.proto
 Stays at 1.0.0 - No new code
 
-### ni.measurements.data.v1.proto
+### ni.panels.v1.proto
+Stays at 1.0.0 - No new code
+
+### ni.protobuf.types
+Release 1.2.0 to get new nitypes 1.1.0
+
+### 
 
 
 
