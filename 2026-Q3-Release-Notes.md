@@ -22,5 +22,10 @@ Stays at 1.1.0 - No new code
 ### ni.measurementlink.proto
 Stays at 1.1.0 - No new code
 
+### ni.measurementlink.sessionmanagement.v1.proto
+Stays at 1.1.0 - No new code
+
+### ni.measurements.data.v1.proto
+Update to 1.1.0 and release
 
 
