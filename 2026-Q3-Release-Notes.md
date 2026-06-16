@@ -44,7 +44,7 @@ Stays at 1.0.0 - No new code
 Stays at 1.0.0 - No new code
 
 ### ni.protobuf.types
-Release 1.2.0 to get new nitypes 1.1.0
+Release 1.2.0 - update dependency `nitypes` to `1.1.0`
 
 
 
