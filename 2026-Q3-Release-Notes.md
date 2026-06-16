@@ -8,3 +8,11 @@ Stays at 1.0.0 - No new code
 Stays at 1.1.0 - No new code
 
 ### ni.measurementlink.discovery.v1.proto
+Stays at 1.1.0 - No new code
+
+### ni.measurementlink.measurement.v1.proto
+Stays at 1.1.1 - No new code
+
+### ni.measurementlink.measurement.v2.proto
+Stays at 1.1.1 - No new code
+
