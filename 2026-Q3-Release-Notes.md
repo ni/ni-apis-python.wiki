@@ -7,6 +7,9 @@ Stays at 1.0.0 - No new code
 ### ni.grpcdevice.v1.proto
 Stays at 1.1.0 - No new code
 
+### ni.measurementlink.discovery.v1.client
+Stays at 1.1.0 - No new code
+
 ### ni.measurementlink.discovery.v1.proto
 Stays at 1.1.0 - No new code
 
@@ -33,8 +36,6 @@ Stays at 1.0.0 - No new code
 
 ### ni.protobuf.types
 Release 1.2.0 to get new nitypes 1.1.0
-
-### 
 
 
 
