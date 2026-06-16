@@ -32,7 +32,7 @@ graph RL
     ni.measurements.data.v1.client --> ni.measurements.metadata.v1.proto
     ni.measurements.data.v1.client --> ni.measurements.data.v1.proto
     ni.measurements.metadata.v1.proto
-    ni.measurements.metadata.v1.client --> ni.measurements.data.v1.proto
+    ni.measurements.metadata.v1.client --> ni.measurements.metadata.v1.proto
     ni.measurements.metadata.v1.client --> ni.measurementlink.discovery.v1.client
     ni.panels.v1.proto
 ```
