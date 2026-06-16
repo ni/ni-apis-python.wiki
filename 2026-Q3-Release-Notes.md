@@ -19,6 +19,9 @@ Stays at 1.1.1 - No new code
 ### ni.measurementlink.measurement.v2.proto
 Stays at 1.1.1 - No new code
 
+### ni.measurementlink.pinmap.v1.client
+Stays at 1.1.0 - No new code
+
 ### ni.measurementlink.pinmap.v1.proto
 Stays at 1.1.0 - No new code
 
